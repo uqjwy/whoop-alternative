@@ -16,6 +16,10 @@ dependencies:
   flutter_blue_plus: ^1.22.0
   permission_handler: ^11.0.1
   
+  # WebView Integration for Figma Design
+  webview_flutter: ^4.4.2
+  flutter_inappwebview: ^6.0.0
+  
   # State Management
   provider: ^6.0.5
   riverpod: ^2.4.0
