@@ -6,6 +6,7 @@ import '../../screens/health_dashboard_screen_simple.dart';
 import '../../screens/sleep_analysis_screen.dart';
 import '../../screens/settings_screen.dart';
 import '../../screens/figma_webview_screen.dart';
+import '../../screens/live_sensor_testing_screen.dart';
 
 class AppRoutes {
   static final GoRouter router = GoRouter(
@@ -35,6 +36,13 @@ class AppRoutes {
         path: '/settings',
         name: 'settings',
         builder: (context, state) => const SettingsScreen(),
+      ),
+      
+      // Live Testing Screen for WebView Integration
+      GoRoute(
+        path: '/live-testing',
+        name: 'live-testing',
+        builder: (context, state) => const LiveSensorTestingScreen(),
       ),
       
       // Figma-designed advanced analytics screens

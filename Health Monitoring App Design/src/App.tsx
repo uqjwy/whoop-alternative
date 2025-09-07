@@ -5,6 +5,7 @@ import { SleepTracking } from './components/sleep-tracking';
 import { StrainRecovery } from './components/strain-recovery';
 import { HealthInsights } from './components/health-insights';
 import { DeviceManagement } from './components/device-management';
+import PWATestingPanel from './components/PWATestingPanel';
 import { flutterBridge } from './flutter-bridge';
 import { 
   Home, 
@@ -12,11 +13,12 @@ import {
   Moon, 
   Zap, 
   Brain, 
-  Smartphone 
+  Smartphone,
+  TestTube
 } from 'lucide-react';
 import './styles/neumorphic.css';
 
-type Screen = 'dashboard' | 'hrv' | 'sleep' | 'strain' | 'insights' | 'device';
+type Screen = 'dashboard' | 'hrv' | 'sleep' | 'strain' | 'insights' | 'device' | 'pwa-testing';
 
 interface TabItem {
   id: Screen;
@@ -30,7 +32,8 @@ const tabs: TabItem[] = [
   { id: 'sleep', label: 'Sleep', icon: Moon },
   { id: 'strain', label: 'Strain', icon: Zap },
   { id: 'insights', label: 'Insights', icon: Brain },
-  { id: 'device', label: 'Device', icon: Smartphone }
+  { id: 'device', label: 'Device', icon: Smartphone },
+  { id: 'pwa-testing', label: 'PWA Test', icon: TestTube }
 ];
 
 export default function App() {
@@ -50,6 +53,8 @@ export default function App() {
         return <HealthInsights />;
       case 'device':
         return <DeviceManagement />;
+      case 'pwa-testing':
+        return <PWATestingPanel />;
       default:
         return <Dashboard />;
     }
