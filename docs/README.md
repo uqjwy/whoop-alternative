@@ -6,35 +6,25 @@ Comprehensive documentation for the Whoop Alternative wearable health monitor pr
 
 ```
 docs/
-├── user-guide/              # End-user documentation
+├── README.md                # This documentation overview
+├── development/             # Development & Setup Guides
+│   ├── FLUTTER_TESTING_GUIDE.md # Flutter app setup and testing
+│   └── GITHUB_SETUP.md     # GitHub repository setup
+├── validation/              # Testing & Validation Results
+│   └── UPPER_ARM_MIGRATION_RESULTS.md # Upper arm placement validation
+├── user-guide/              # End-user documentation (planned)
 │   ├── getting-started.md   # Initial setup and pairing
 │   ├── daily-use.md        # How to use the device
 │   ├── app-guide.md        # Mobile app instructions
 │   ├── troubleshooting.md  # Common issues and solutions
 │   └── safety-warnings.md  # Important safety information
-├── technical/               # Technical documentation
+├── technical/               # Technical documentation (planned)
 │   ├── architecture.md     # System architecture overview
 │   ├── firmware-api.md     # Firmware API documentation
 │   ├── ble-protocol.md     # BLE communication protocol
 │   ├── algorithms.md       # Signal processing algorithms
 │   └── calibration.md      # Device calibration procedures
-├── development/             # Developer documentation
-│   ├── build-system.md     # How to build firmware/app
-│   ├── debugging.md        # Debugging procedures
-│   ├── testing.md          # Test procedures and requirements
-│   ├── contributing.md     # Contribution guidelines
-│   └── coding-standards.md # Code style and standards
-├── validation/              # Validation and testing
-│   ├── test-plans/         # Detailed test plans
-│   ├── validation-reports/ # Test results and reports
-│   ├── clinical-studies/   # Clinical validation data
-│   └── compliance/         # Regulatory compliance docs
-├── hardware/                # Hardware documentation
-│   ├── schematic-review.md # Circuit design documentation
-│   ├── pcb-guidelines.md   # PCB design guidelines
-│   ├── mechanical-specs.md # Mechanical specifications
-│   └── manufacturing.md    # Manufacturing procedures
-└── regulatory/              # Regulatory and legal
+└── regulatory/              # Regulatory and legal (planned)
     ├── fcc-certification.md # FCC certification process
     ├── ce-marking.md       # CE marking requirements
     ├── privacy-policy.md   # Data privacy policy
@@ -83,7 +73,7 @@ docs/
 │ └─────────────┘ │           │ └─────────────┘ │
 │                 │           │                 │
 │ ┌─────────────┐ │           │ ┌─────────────┐ │
-│ │   BMA400    │ │           │ │   Charts &  │ │
+│ │ICM-42688-P  │ │           │ │   Charts &  │ │
 │ │ IMU Sensor  │ │           │ │ Analytics   │ │
 │ └─────────────┘ │           │ └─────────────┘ │
 └─────────────────┘           └─────────────────┘

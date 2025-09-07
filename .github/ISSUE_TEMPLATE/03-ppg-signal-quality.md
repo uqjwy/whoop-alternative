@@ -54,7 +54,7 @@ Validate PPG signal quality and heart rate accuracy for upper arm placement usin
 
 - Use PPG pipeline in `firmware/modules/ppg_pipeline/`
 - Reference signal flow documentation in `SIGNAL_FLOW.md`
-- Follow upper arm optimization from `UPPER_ARM_MIGRATION_RESULTS.md`
+- Follow upper arm optimization from `docs/validation/UPPER_ARM_MIGRATION_RESULTS.md`
 
 **Priority:** Critical  
 **Estimated Time:** 2-3 weeks  

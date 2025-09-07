@@ -157,8 +157,8 @@ typedef struct {
 } sensor_manager_t;
 
 bool sensor_manager_init(sensor_manager_t* manager, const char* sensor_type) {
-    if (strcmp(sensor_type, "MAX30101") == 0) {
-        manager->ppg_ops = &max30101_ops;
+    if (strcmp(sensor_type, "MAX86141") == 0) {
+        manager->ppg_ops = &max86141_ops;
         manager->config = (ppg_config_t){
             .sample_rate = 100,
             .led_current = {25, 25, 0, 0},

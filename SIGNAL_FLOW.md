@@ -40,27 +40,28 @@ LED (660nm/880nm) → Gewebe → Photodiode → TIA → ADC → Digital Filter �
 #define PPG_FIFO_DEPTH          128
 ```
 
-### 1.2 IMU-Sensor (BMA400)
+### 1.2 IMU-Sensor (ICM-42688-P)
 
-**Erfassungsort:** Oberarm (3-Achsen-Beschleunigung)  
-**Hardware:** BMA400 Ultra-Low Power Accelerometer  
-**I²C-Adresse:** 0x14  
+**Erfassungsort:** Oberarm (6-DOF: 3-Achsen Gyro + 3-Achsen Accel)  
+**Hardware:** ICM-42688-P High-Performance 6-DOF IMU  
+**I²C-Adresse:** 0x68  
 
 #### Erfasste Signale:
-- **X-Achse:** Lateral-Bewegung
-- **Y-Achse:** Vertikal-Bewegung  
-- **Z-Achse:** Vor-/Rückwärts-Bewegung
-- **Sample Rate:** 12.5-800 Hz
-- **Auflösung:** 12-bit
-- **Messbereich:** ±2g, ±4g, ±8g, ±16g
+- **Accelerometer:** X/Y/Z-Achsen Beschleunigung
+- **Gyroscope:** X/Y/Z-Achsen Winkelgeschwindigkeit
+- **Sample Rate:** 12.5Hz - 8kHz (konfigurierbar)
+- **Auflösung:** 16-bit
+- **Accel Range:** ±2g, ±4g, ±8g, ±16g
+- **Gyro Range:** ±250, ±500, ±1000, ±2000 dps
 
 #### Hardware-Features:
 ```c
-// firmware/drivers/imu/bma400.h
-#define BMA400_RANGE_2G         0x00
-#define BMA400_ODR_25HZ         0x06
-#define BMA400_STEP_COUNTER     0x01
-#define BMA400_ACTIVITY_DETECT  0x02
+// firmware/drivers/imu/icm42688p.h
+#define ICM42688P_ACCEL_RANGE_2G    0x00
+#define ICM42688P_GYRO_RANGE_250DPS 0x00
+#define ICM42688P_ODR_25HZ          0x06
+#define ICM42688P_FIFO_MODE         0x01
+#define ICM42688P_INT_STATUS        0x02
 ```
 
 ### 1.3 Temperatur-Sensor (MAX30205)

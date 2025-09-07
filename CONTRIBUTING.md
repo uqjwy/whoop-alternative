@@ -73,7 +73,7 @@ pip install west pyocd
 # Hardware requirements
 # - nRF52840 Development Kit
 # - MAX86141 Evaluation Kit or breakout board
-# - BMA400 breakout board
+# - ICM-42688-P breakout board
 ```
 
 #### Mobile App Development

@@ -66,7 +66,7 @@ BLE Heart Rate Service für Echtzeitdatenübertragung.
 - [DEVELOPMENT_ROADMAP.md](../../DEVELOPMENT_ROADMAP.md) - Vollständiger Entwicklungsplan
 - [firmware/README.md](../../firmware/README.md) - Firmware Setup Anleitung
 - [SIGNAL_FLOW.md](../../SIGNAL_FLOW.md) - Sensor-zu-App Pipeline
-- [UPPER_ARM_MIGRATION_RESULTS.md](../../UPPER_ARM_MIGRATION_RESULTS.md) - Oberarm Optimierung
+- [docs/validation/UPPER_ARM_MIGRATION_RESULTS.md](../../docs/validation/UPPER_ARM_MIGRATION_RESULTS.md) - Oberarm Optimierung
 
 ---
 

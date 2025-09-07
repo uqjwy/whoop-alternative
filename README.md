@@ -19,7 +19,7 @@ Ein Open-Source Fitness-Tracker mit Fokus auf Herzfrequenzvariabilität (HRV), S
 ### Hauptkomponenten
 - **MCU/BLE:** nRF52840-Modul (Raytac MDBT50Q)
 - **PPG-AFE:** MAX86141 + OSRAM SFH7050 LED/PD
-- **IMU:** BMA400 (Low-Power)
+- **IMU:** ICM-42688-P (6-DOF, Low-Power)
 - **Temperatur:** MAX30205 (Hauttemperatur-Trends)
 - **Power:** BQ24074 (Lader), TPS62740 (Buck 3.0V), MAX17048 (Fuel Gauge)
 - **Speicher:** SPI-NOR Flash 8MB (W25Q64)
@@ -34,28 +34,27 @@ Ein Open-Source Fitness-Tracker mit Fokus auf Herzfrequenzvariabilität (HRV), S
 ## 🏗️ Projektstruktur
 
 ```
-firmware/           # Zephyr RTOS Firmware
-├── app/           # Hauptanwendung
-├── drivers/       # Hardware-Treiber (PPG, IMU, Temp, Flash)
-├── modules/       # Signalverarbeitung & Algorithmen
-├── ble/          # Bluetooth Low Energy Services
-├── storage/      # Flash-Speicher Management
-├── power/        # Energiemanagement
-└── tests/        # Unit & Hardware-Tests
+firmware/         # nRF52840 Firmware (Zephyr RTOS)
+├── drivers/     # Sensor-Treiber (PPG, IMU, Temp)
+├── modules/     # Signalverarbeitung (HRV, Sleep)
+└── tests/       # Unit Tests & Hardware Tests
 
-app/               # Mobile App & Analyse-Tools
-├── mobile/       # Flutter Mobile App
-└── notebooks/    # Python-Analyse & Validierung
+app/              # Mobile Application
+└── mobile/      # Flutter App für iOS/Android
 
-hardware/          # Hardware-Design
-├── schematics/   # PCB-Schaltpläne
-├── pcb/         # PCB-Layout
-└── mech/        # Mechanik (Gehäuse, Armband)
+hardware/         # Hardware-Design
+├── schematics/  # PCB-Schaltpläne
+├── pcb/        # PCB-Layout
+└── mech/       # Mechanik (Gehäuse, Armband)
 
-docs/             # Dokumentation
-├── testplans/   # Testpläne & Validierung
-├── risks/       # Risikoanalyse
-└── user-guide/ # Benutzerhandbuch
+docs/            # Dokumentation
+├── development/ # Setup & Development Guides
+├── validation/ # Test Results & Validation
+└── README.md   # Documentation Overview
+
+scripts/         # Build & Test Scripts
+└── test_wrist_artifacts.sh # Validation Tests
+```
 ```
 
 ## 🚀 Quick Start

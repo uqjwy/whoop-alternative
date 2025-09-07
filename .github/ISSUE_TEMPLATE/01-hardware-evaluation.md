@@ -21,13 +21,13 @@ Set up and validate the nRF52840-DK development environment for upper arm wearab
 ## 🛠️ Tasks
 
 ### Hardware Components (Updated List - €190 total):
-- [ ] **nRF52840-DK Development Kit** (€45) ✅ Already owned
+- [ ] **nRF52840-DK Development Kit** (€45)
 - [ ] **MAX86141 Evaluation Board** (€85) - **UPGRADE NEEDED**
   - Current: MAX30101 (consumer-grade)
   - Needed: MAX86141 (medical-grade, better for upper arm)
-- [ ] **ICM-42688-P Breakout Board** (€30) ✅ Already owned
+- [ ] **ICM-42688-P Breakout Board** (€30)
   - 6-DOF IMU (replaces separate accel/gyro)
-- [ ] **MAX30205 Temperature Sensor** (€15) ✅ Already owned
+- [ ] **MAX30205 Temperature Sensor** (€15)
 - [ ] **Breadboard + Jumperwires** (€15)
 
 ### Development Environment Setup:

@@ -5,7 +5,7 @@
 	Wearable fitness tracker project (Whoop alternative) with:
 	- nRF52840 MCU with Zephyr RTOS firmware
 	- MAX86141 PPG sensor for heart rate monitoring  
-	- BMA400 IMU for activity tracking
+	- ICM-42688-P IMU for activity tracking
 	- Health monitoring features (HRV, sleep, strain, illness prediction)
 	- Mobile app for data visualization
 	- Hardware design files and documentation
@@ -22,7 +22,7 @@
 - [x] Customize the Project
 	Project customized with:
 	- Detailed firmware architecture with nRF52840
-	- Complete sensor driver headers (MAX86141, BMA400, MAX30205)
+	- Complete sensor driver headers (MAX86141, ICM-42688-P, MAX30205)
 	- Signal processing pipeline for PPG analysis
 	- HRV calculation module with time/frequency domain analysis
 	- Health trends monitoring with illness prediction
@@ -54,7 +54,7 @@
 - [ ] Create and Run Task
 	Current development phase tasks:
 	- Hardware evaluation with nRF52840-DK
-	- Sensor integration (MAX86141, BMA400, MAX30205)
+	- Sensor integration (MAX86141, ICM-42688-P, MAX30205)
 	- PPG signal quality validation at upper arm
 	- Real-time data pipeline implementation
 	- 24-hour battery life testing

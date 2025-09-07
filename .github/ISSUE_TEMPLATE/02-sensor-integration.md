@@ -1,6 +1,6 @@
 ---
 name: Sensor Integration Tasks
-about: Implement and validate sensor drivers for MAX86141, BMA400, and MAX30205
+about: Implement and validate sensor drivers for MAX86141, ICM-42688-P, and MAX30205
 title: 'Sensor Integration - Driver Implementation & Validation'
 labels: ['phase-1', 'drivers', 'sensors', 'high-priority']
 assignees: ''
